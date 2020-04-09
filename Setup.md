@@ -1,6 +1,10 @@
 # Setup
 Instructions to install the web interface.
 
+## Note
+
+HideMyPlugins Web Interface is an preview snapshot, this version should not be used in an production environment, or expose it to the public internet... Bugs or possibly security exploits may be present. Proceed with caution and at your own risk if you plan to use this in a production environment.
+
 ## Requirements
 Minimum requirements:
 * A website with a web hosting `(Not Provided.)`
